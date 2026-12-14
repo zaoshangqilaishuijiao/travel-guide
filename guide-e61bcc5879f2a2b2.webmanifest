@@ -1,0 +1,23 @@
+{
+  "id": "./?guide=seoul-duo-demo",
+  "name": "首尔首日 · Duo 测试",
+  "short_name": "首尔 Duo",
+  "lang": "zh-CN",
+  "start_url": "./seoul-day1-duo-demo.html",
+  "scope": "./",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "assets/guide-59adfda59dde0194e326601f-c115970b1d54-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/guide-59adfda59dde0194e326601f-f7520205557a-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
